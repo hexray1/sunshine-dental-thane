@@ -1,0 +1,225 @@
+{
+  "slug": "sunshine-dental-thane",
+  "name": "Sunshine Dental Care and Implant Centre",
+  "short_name": "Sunshine Dental",
+  "brand_mark": "S",
+  "tagline": "Dental Care & Implant Centre · Kasarvadavali, Thane",
+  "city": "Thane",
+  "area": "Kasarvadavali, Thane West",
+  "state": "Maharashtra",
+  "pincode": "400615",
+  "address": "Shop No. 19, Krishna Greenland Park, Service Road, Near Mahindra Showroom & Oscar Hospital, Kasarvadavali, Thane West, Thane, Maharashtra 400615",
+  "landmark": "Near Mahindra Showroom and Oscar Hospital, Kasarvadavali",
+  "phone_display": "079721 74988",
+  "phone_tel": "+917972174988",
+  "whatsapp": null,
+  "email": null,
+  "rating": 4.9,
+  "review_count": 433,
+  "five_star_count": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Sunshine+Dental+Care+and+Implant+Centre+Kasarvadavali+Thane",
+  "maps_embed": null,
+  "site_url": "https://sunshine-dental-thane.vercel.app",
+  "hours": [
+    {
+      "days": "Monday – Sunday",
+      "time": "10:00 AM – 2:00 PM, 5:30 – 10:00 PM"
+    }
+  ],
+  "hours_summary": "Daily 10 AM–2 PM & 5:30–10 PM",
+  "open_hours": {
+    "0": [
+      [
+        10,
+        14
+      ],
+      [
+        17.5,
+        22
+      ]
+    ],
+    "1": [
+      [
+        10,
+        14
+      ],
+      [
+        17.5,
+        22
+      ]
+    ],
+    "2": [
+      [
+        10,
+        14
+      ],
+      [
+        17.5,
+        22
+      ]
+    ],
+    "3": [
+      [
+        10,
+        14
+      ],
+      [
+        17.5,
+        22
+      ]
+    ],
+    "4": [
+      [
+        10,
+        14
+      ],
+      [
+        17.5,
+        22
+      ]
+    ],
+    "5": [
+      [
+        10,
+        14
+      ],
+      [
+        17.5,
+        22
+      ]
+    ],
+    "6": [
+      [
+        10,
+        14
+      ],
+      [
+        17.5,
+        22
+      ]
+    ]
+  },
+  "doctor": {
+    "name": "Dr. Jay Patil",
+    "role": "Dental Surgeon",
+    "qualifications": null,
+    "bio": [
+      "Dr. Jay Patil leads care at Sunshine Dental Care and Implant Centre in Kasarvadavali, Thane West. Patients reviewing the clinic describe him as polite and well-spoken, with a manner that helps them feel comfortable throughout treatment.",
+      "Reviewers mention painless treatment and natural-looking results, including braces relapse correction at the clinic."
+    ],
+    "focus": [
+      "Dental Implants",
+      "Braces & Alignment Care",
+      "Painless Dentistry",
+      "General Dentistry"
+    ]
+  },
+  "languages": [
+    "English"
+  ],
+  "services_listed": [
+    "dental-implants",
+    "braces-aligners",
+    "root-canal"
+  ],
+  "facilities": [],
+  "consult_fee": null,
+  "accent": {
+    "accent": "#6b7c1e",
+    "accent_d": "#546317",
+    "accent_soft": "#eff2dd",
+    "ink": "#1d2408",
+    "ink_2": "#2c3610",
+    "glow": "rgba(107,124,30,.24)"
+  },
+  "images": {
+    "hero": "6627562.jpg",
+    "about": "6502306.jpg",
+    "doctor": "3845125.jpg",
+    "gallery": [
+      "6627562.jpg",
+      "3845624.jpg",
+      "3845548.jpg",
+      "4269370.jpg",
+      "3845189.jpg",
+      "4269361.jpg",
+      "6502306.jpg",
+      "3845125.jpg"
+    ]
+  },
+  "copy": {
+    "hero_lines": [
+      "Implants and gentle care",
+      "in *Kasarvadavali*, Thane"
+    ],
+    "hero_sub": "Sunshine Dental Care and Implant Centre, near Mahindra Showroom and Oscar Hospital, combines implant dentistry with calm, painless everyday care by Dr. Jay Patil.",
+    "why_intro": "A Kasarvadavali clinic where comfort and natural-looking results come first.",
+    "why_points": [
+      [
+        "Implant centre care",
+        "As its name says, the clinic focuses on dental implants alongside complete family dentistry."
+      ],
+      [
+        "Calm, polite approach",
+        "Reviewers describe Dr. Jay Patil as polite and well-spoken, helping patients relax through treatment."
+      ],
+      [
+        "Open every day",
+        "Morning and evening sessions seven days a week fit busy Ghodbunder Road schedules."
+      ],
+      [
+        "Natural-looking results",
+        "Patients mention painless treatment and teeth that look completely natural afterwards."
+      ]
+    ],
+    "about_intro": "Sunshine care for Kasarvadavali smiles, morning and evening, every day.",
+    "about_paras": [
+      "Sunshine Dental Care and Implant Centre is located at Shop No. 19, Krishna Greenland Park, on the service road near Mahindra Showroom and Oscar Hospital in Kasarvadavali, Thane West.",
+      "Led by Dr. Jay Patil, the clinic provides implant dentistry and general dental care, including alignment-related treatment such as braces relapse correction mentioned by reviewers.",
+      "The clinic holds a 4.9-star Google rating across 433 reviews and is open daily in morning and evening sessions. Call 079721 74988 to book your visit."
+    ],
+    "doctor_intro": "Dr. Jay Patil is known among patients for a polite, reassuring manner and painless, natural-looking treatment.",
+    "journey_intro": "From implant planning to everyday check-ups, your treatment at Kasarvadavali is paced around your comfort.",
+    "reviews_intro": "Real Google review highlights for Sunshine Dental Care, Kasarvadavali.",
+    "location_note": "Find us at Krishna Greenland Park, service road, Kasarvadavali — near Mahindra Showroom and Oscar Hospital, Thane West.",
+    "footer_about": "Sunshine Dental Care and Implant Centre, Kasarvadavali, Thane West — implant and family dentistry by Dr. Jay Patil.",
+    "cta_title": "Visit Sunshine Dental in Kasarvadavali",
+    "cta_sub": "Call 079721 74988 — open daily 10 AM to 2 PM and 5:30 to 10 PM.",
+    "seo_title": "Sunshine Dental Care and Implant Centre, Kasarvadavali Thane",
+    "seo_desc": "Sunshine Dental Care and Implant Centre, Kasarvadavali, Thane West. Dr. Jay Patil, implants and gentle family dentistry. Rated 4.9 from 433 Google reviews. Call 079721 74988."
+  },
+  "reviews": [
+    {
+      "name": "Komal Joshi",
+      "stars": 5,
+      "treatment": "Braces Relapse Treatment",
+      "text": "I visited Sunshine Dental Care for my braces relapse treatment, and my experience has been excellent. Dr. Jay Patil is extremely polite, well-spoken, and makes you feel comfortable throughout the process."
+    }
+  ],
+  "faqs": [
+    [
+      "Where is Sunshine Dental Care and Implant Centre located?",
+      "Shop No. 19, Krishna Greenland Park, Service Road, near Mahindra Showroom and Oscar Hospital, Kasarvadavali, Thane West, Thane 400615."
+    ],
+    [
+      "Who is the doctor at Sunshine Dental Care?",
+      "Dr. Jay Patil leads treatment at the clinic."
+    ],
+    [
+      "What are the clinic hours?",
+      "Open daily, 10:00 AM to 2:00 PM and 5:30 PM to 10:00 PM, as per the Google listing. Please call to confirm holiday timings."
+    ],
+    [
+      "Does the clinic provide dental implants?",
+      "Yes, it is an implant centre. Suitability and the treatment plan are confirmed after examination and X-ray assessment."
+    ],
+    [
+      "What is the consultation fee?",
+      "Please confirm the current consultation fee when you call 079721 74988."
+    ],
+    [
+      "How do I book an appointment?",
+      "Call 079721 74988 during clinic hours to schedule your visit."
+    ]
+  ]
+}
